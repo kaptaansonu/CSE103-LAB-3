@@ -1,3 +1,4 @@
+
 # CSE103 Lab — LAB 3: GitHub Collaboration & API Interaction
 
 ![Last Commit](https://img.shields.io/github/last-commit/kaptaansonu/CSE103-LAB-3)
@@ -27,7 +28,7 @@ CSE103-LAB-3/
 | Meaningful commits | Completed |
 | Remote push / pull | Completed |
 | Markdown docs | Completed |
-| API interaction | Pending |
+| API interaction | Completed |
 
 ## How to Run
 
